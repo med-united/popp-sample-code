@@ -505,6 +505,15 @@ For PoPP-Token claims see [api-popp](https://github.com/gematik/api-popp/blob/ma
 ### PoPP-Token with Standard-Kartenleser instead of Konnektor for generating sample messages
 ![PoPP-Token with Standard-Kartenleser](images/PoPP_Beispielnachrichten_Konnektor.drawio.svg)
 
+## Publishing the Debian package
+
+The Debian packages `popp-client` and `vsdm2-client` are published to packages.service-health.de only by the GitHub Actions workflows
+`debian-package-popp-client.yml` and `debian-package-vsdm2-client.yml` on the
+branch `patched-alex`. Do not publish by hand, and never upload a local copy of the
+repository to the package server.
+
+The rules for publishing are described in the internal documentation.
+
 ## License
 
 Copyright 2025-2026 gematik GmbH
